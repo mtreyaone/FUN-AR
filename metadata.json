@@ -1,0 +1,6 @@
+{
+  "name": "AR Physics Playground",
+  "description": "An interactive camera-based physics playground using MediaPipe Hands and Matter.js. Interact with physical elements using real-time hand gestures.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
